@@ -1,8 +1,8 @@
-# 주인 없는 좌판 (TEN STRANGE GAMES)
+# 틈새 놀이 좌판 (TEN STRANGE GAMES)
 
-[![좌판](card-3.jpg)](https://jerrybng.github.io/ten-strange-games/)
+[![좌판](card-4.jpg)](https://jerrybng.github.io/ten-strange-games/)
 
-골목 끝 좌판에 이상한 물건이 열 개 놓여 있습니다. 하나씩 집어 보세요.
+문방구 앞 좌판에 이상한 물건이 열 개 놓여 있습니다. 하나씩 집어 보세요.
 
 **[바로 하기](https://jerrybng.github.io/ten-strange-games/)**
 
