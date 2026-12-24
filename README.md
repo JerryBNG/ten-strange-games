@@ -14,4 +14,4 @@
 
 이 저장소에는 실행 파일만 있습니다. 내용을 미리 알게 되는 자료는 담지 않았습니다.
 
-글꼴은 모두 SIL Open Font License이며 원문은 `fonts/LICENSE-*`에 있습니다. 그림과 소리는 전부 코드로 만들었습니다.
+글꼴은 모두 SIL Open Font License이며 원문은 `fonts/LICENSE-*`에 있습니다. 그림과 소리는 전부 코드로 만들었습니다. 「버릇」의 배경음악은 직접 지은 곡이고, 악기 소리 일부에 FluidR3 GM(MIT)을 썼습니다. 원문은 `music/LICENSE-FluidR3.md`에 있습니다.
