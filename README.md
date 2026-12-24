@@ -1,10 +1,10 @@
 # 틈새 놀이 좌판 (TEN STRANGE GAMES)
 
-[![좌판](card-5.jpg)](https://jerrybng.github.io/ten-strange-games/)
+[![좌판](card-5.jpg)](https://pick.sidebrew.kr/)
 
 문방구 앞 좌판에 이상한 물건이 열 개 놓여 있습니다. 하나씩 집어 보세요.
 
-**[바로 하기](https://jerrybng.github.io/ten-strange-games/)**
+**[바로 하기](https://pick.sidebrew.kr/)**
 
 - 브라우저에서 바로 하는 한국어 싱글플레이 게임 10편입니다. PC와 폰에서 됩니다. 설치와 로그인이 없습니다.
 - PC에서는 Chrome이나 Edge 최신판, 1366×768 이상의 화면, 마우스와 소리를 권합니다. 폰에서는 손가락으로 하고, 세로와 가로 어느 쪽으로 들어도 됩니다.
