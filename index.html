@@ -17,5 +17,13 @@
 </head>
 <body>
 <div id="app"></div>
+<script>
+  // The stall creates the donation link only when the coffee note opens.
+  document.addEventListener('click', event => {
+    const link = event.target.closest?.('a.cf-go[href="https://buymeacoffee.com/sidebrew"]')
+    if (link) link.setAttribute('data-sidebrew-support', '')
+  }, true)
+</script>
+<script async src="https://sidebrew.kr/widgets/support.js" referrerpolicy="no-referrer"></script>
 </body>
 </html>
